@@ -1,0 +1,201 @@
+[
+    {
+        "ID": 1000,
+        "Password": "admin",
+        "Profile": {
+            "Name": "Dina Nabil",
+            "Phone": "01000000001",
+            "Email": "dina@gmail.com",
+            "Gender": "Female",
+            "Age": 23,
+            "City": "Cairo"
+        },
+        "Account": {
+            "Type": "Admin"
+        },
+        "Wallet": {
+            "Balance": 600.9
+        },
+        "Settings": {},
+        "Transactions": [
+            {
+                "Type": "Deposit",
+                "Amount": 1000,
+                "Currency": "EGP",
+                "EGP Amount": 1000,
+                "Date/Time": "2026-08-23 12:20:08"
+            },
+            {
+                "Type": "Withdraw",
+                "Amount": 10,
+                "Currency": "USD",
+                "EGP Amount": 300,
+                "Date/Time": "2026-08-23 12:20:54"
+            },
+            {
+                "Type": "Transfer Out",
+                "Amount": 700,
+                "Currency": "EGP",
+                "EGP Amount": 700,
+                "Date/Time": "2026-08-23 12:22:23",
+                "ToID": 1001
+            },
+            {
+                "Type": "Transfer In",
+                "Amount": 600.9,
+                "Currency": "EGP",
+                "EGP Amount": 600.9,
+                "Date/Time": "2026-08-23 20:43:18",
+                "FromID": 1001
+            }
+        ]
+    },
+    {
+        "ID": 1001,
+        "Password": "256",
+        "Profile": {
+            "Name": "Adam Ahmed",
+            "Phone": "01000000002",
+            "Email": "adam.egy6@gmail.com",
+            "Gender": "Male",
+            "Age": 20,
+            "City": "Cairo"
+        },
+        "Account": {
+            "Type": "VIP"
+        },
+        "Wallet": {
+            "Balance": 6484.5
+        },
+        "Settings": {},
+        "Transactions": [
+            {
+                "Type": "Deposit",
+                "Amount": 5000,
+                "Currency": "EGP",
+                "EGP Amount": 5000,
+                "Date/Time": "2026-08-21 19:00:00"
+            },
+            {
+                "Type": "Transfer In",
+                "Amount": 700,
+                "Currency": "EGP",
+                "EGP Amount": 700,
+                "Date/Time": "2026-08-23 12:22:23",
+                "FromID": 1000
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 20.0,
+                "Currency": "USD",
+                "EGP Amount": 600.0,
+                "Date/Time": "2026-08-23 20:39:44"
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 20.5,
+                "Currency": "USD",
+                "EGP Amount": 615.0,
+                "Date/Time": "2026-08-23 20:40:06"
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 20.8,
+                "Currency": "USD",
+                "EGP Amount": 624.0,
+                "Date/Time": "2026-08-23 20:40:19"
+            },
+            {
+                "Type": "Withdraw",
+                "Amount": 50.4,
+                "Currency": "SAR",
+                "EGP Amount": 453.59999999999997,
+                "Date/Time": "2026-08-23 20:42:10"
+            },
+            {
+                "Type": "Transfer Out",
+                "Amount": 600.9,
+                "Currency": "EGP",
+                "EGP Amount": 600.9,
+                "Date/Time": "2026-08-23 20:43:18",
+                "ToID": 1000
+            }
+        ]
+    },
+    {
+        "ID": 1002,
+        "Password": "123",
+        "Profile": {
+            "Name": "Seif ElDmerdash",
+            "Phone": "01000000003",
+            "Email": "seif@gmail.com",
+            "Gender": "Male",
+            "Age": 19,
+            "City": "Giza"
+        },
+        "Account": {
+            "Type": "Regular"
+        },
+        "Wallet": {
+            "Balance": 3000
+        },
+        "Settings": {},
+        "Transactions": [
+            {
+                "Type": "Deposit",
+                "Amount": 3000,
+                "Currency": "EGP",
+                "EGP Amount": 3000,
+                "Date/Time": "2026-08-21 19:05:00"
+            }
+        ]
+    },
+    {
+        "ID": 1003,
+        "Password": "456",
+        "Profile": {
+            "Name": "Mai ElAraby",
+            "Phone": "01000000004",
+            "Email": "mai@gmail.com",
+            "Gender": "Female",
+            "Age": 18,
+            "City": "Alexanderia"
+        },
+        "Account": {
+            "Type": "Regular"
+        },
+        "Wallet": {
+            "Balance": 2000
+        },
+        "Settings": {},
+        "Transactions": [
+            {
+                "Type": "Deposit",
+                "Amount": 2000,
+                "Currency": "EGP",
+                "EGP Amount": 2000,
+                "Date/Time": "2026-08-21 19:10:00"
+            }
+        ]
+    },
+    {
+        "ID": 1004,
+        "Password": "123",
+        "Profile": {
+            "Name": "Karim Mohamed",
+            "Phone": "01000000002",
+            "Email": "adam.egy6@gmail.com",
+            "Gender": "Male",
+            "Age": 20,
+            "City": "Cairo"
+        },
+        "Account": {
+            "Type": "VIP"
+        },
+        "Wallet": {
+            "Balance": 0
+        },
+        "Settings": {},
+        "Transactions": []
+    }
+]

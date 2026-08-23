@@ -577,7 +577,7 @@ def transfer(logged_user, all_users):
             }
         )
 
-        upgraded = checkVIPUpgrade(logged_user)
+        checkVIPUpgrade(receiverUser)
 
         saveData(all_users, msg=False)
 
@@ -586,12 +586,6 @@ def transfer(logged_user, all_users):
             f"  TRANSFER SUCCESSFUL: {round(amount, 2)} {currency} sent to {receiverUser['Profile']['Name']}"
         )
         print("=" * 45 + "\n")
-
-        if upgraded:
-            print("\n" + "*" * 45)
-            print("  CONGRATULATIONS! Your account has been")
-            print("  upgraded to VIP status!")
-            print("*" * 45 + "\n")
 
         break
 

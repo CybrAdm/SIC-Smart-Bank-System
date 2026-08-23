@@ -180,13 +180,5 @@ sic-smart-bank-system/
 - Admin accounts cannot be created through registration; at least one user
   in `data.json` must already have `"Type": "Admin"` before running the
   program in order to access admin reports and ATM management.
-- Automatic VIP upgrade (balance ≥ 10,000 EGP) is checked after a deposit or
-  an incoming transfer, but not retroactively for balances already above the
-  threshold when the account was created.
 - `data.json` must exist before the program starts, since the app does not
   create the file automatically on first run.
-
-## Persistence (Bonus)
-User data is saved to and loaded from `data.json` after every state-changing
-operation (`saveData()` / `loadData()`), satisfying the JSON persistence
-bonus requirement.

@@ -9,13 +9,13 @@ admin reports, using **only Chapter 2 concepts**: lists, tuples, dictionaries,
 
 ## Features
 
-- 🔐 **Registration & Login** — unique auto-generated user ID, 3-attempt login limit, duplicate phone/email prevention
-- 💰 **Wallet Operations** — deposit, withdraw, transfer between users in EGP, USD, or SAR
-- 📜 **Transaction History** — first, last, and last-5 views via sequence slicing
-- 🏧 **ATM/Branch Status** — role-aware 2D grid (regular users see a default 4×4 grid; admins can create custom-sized grids and update individual ATMs)
-- ⚙️ **Account Settings** — update city, phone, email, password, and emergency contact, with a `deepcopy`-backed snapshot and undo
-- 📊 **Admin Reports** — duplicate detection, transaction frequency, per-user transaction breakdown, user segmentation (active/VIP/failed-login/transfers) with set operations, and a full user list
-- 💾 **JSON Persistence** — all data is saved to and loaded from `data.json` automatically (bonus requirement)
+-  **Registration & Login** — unique auto-generated user ID, 3-attempt login limit, duplicate phone/email prevention
+-  **Wallet Operations** — deposit, withdraw, transfer between users in EGP, USD, or SAR
+-  **Transaction History** — first, last, and last-5 views via sequence slicing
+-  **ATM/Branch Status** — role-aware 2D grid (regular users see a default 4×4 grid; admins can create custom-sized grids and update individual ATMs)
+-  **Account Settings** — update city, phone, email, password, and emergency contact, with a `deepcopy`-backed snapshot and undo
+-  **Admin Reports** — duplicate detection, transaction frequency, per-user transaction breakdown, user segmentation (active/VIP/failed-login/transfers) with set operations, and a full user list
+-  **JSON Persistence** — all data is saved to and loaded from `data.json` automatically (bonus requirement)
 
 ## Getting Started
 
